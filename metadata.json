@@ -1,0 +1,6 @@
+{
+  "name": "Cutia",
+  "description": "Studio de montage vidéo automatique assisté par IA en français pour le gaming, les lives, YouTube, TikTok et Shorts. Enregistrement sans coupure, sous-titres, musique, multi-écrans et caméra téléphone par QR code.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
